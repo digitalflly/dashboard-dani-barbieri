@@ -7,7 +7,7 @@
 import type { ChartConfiguration } from 'chart.js'
 import { fmtNum } from './format'
 import { MONTH_NAMES } from './dates'
-import { STORY_SEQS, STORY_RESULTS, type StorySeq, type StoryItem, type StoryResult } from './storiesData'
+import { STORY_SEQS, STORY_RESULTS, STORY_ACTIVE, type StorySeq, type StoryItem, type StoryResult } from './storiesData'
 import type { DashState } from './useDashboard'
 import type { MonthDef } from './types'
 
@@ -193,7 +193,7 @@ export function storiesVM(S: DashState): StoriesVM {
   // ---- sequência selecionada (padrão: a mais recente do período) ou "ver tudo" ----
   const allMode = !!S.storyAll
   const sel = calcs.find((c) => c.seq.id === S.storySeq) || calcs[calcs.length - 1]
-  const seqBtns = calcs.map((c) => ({ id: c.seq.id, label: `${dm(c.seq.id)} · ${c.seq.name}`, active: !allMode && c === sel }))
+  const seqBtns = calcs.map((c) => ({ id: c.seq.id, label: `${dm(c.seq.id)} · ${c.seq.name}${STORY_ACTIVE.indexOf(c.seq.id) >= 0 ? ' · ativo' : ''}`, active: !allMode && c === sel }))
   const W = [82, 75, 68, 61, 54, 47]
   const intLeft = (n: number, reach: number, kind: string): string => kind + (reach ? ' · ' + pct((n / reach) * 100) + ' do alcance' : '')
 
