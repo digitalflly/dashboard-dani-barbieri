@@ -43,4 +43,5 @@ export const STORY_ACTIVE: string[] = []
 export const STORY_RESULTS: Record<string, StoryResult> = {
   '2026-11-17': { agendamentos: ['Gabriela'] },
   '2026-11-25': { agendamentos: ['Giovanna'] },
+  '2026-12-02': { agendamentos: ['Jaqueline'] },
 }
