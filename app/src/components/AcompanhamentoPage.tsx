@@ -179,8 +179,8 @@ export default function AcompanhamentoPage({ dash }: { dash: Dashboard }) {
       <div style={{ margin: '30px 0 16px' }}>
         <div style={sectionTitle}>Seguidores qualificados</div>
         <div style={{ fontSize: 12, color: 'var(--text-muted)', marginTop: 5, lineHeight: 1.5 }}>
-          Classificação da base por @ + biografia (profissão dentro do ICP). Dado extraído manualmente — outubro 01–31/10, novembro 01–18/11
-          (parcial). Clique no mês para abrir as semanas, e na semana para abrir os dias.
+          Classificação da base por @ + biografia (profissão dentro do ICP). Dado extraído manualmente — outubro 01–31/10, novembro 01–29/11.
+          Clique no mês para abrir as semanas, e na semana para abrir os dias.
         </div>
       </div>
       <div className="b-card" style={{ padding: '20px 22px', marginBottom: 16 }}>
@@ -215,7 +215,7 @@ export default function AcompanhamentoPage({ dash }: { dash: Dashboard }) {
           </table>
         </div>
         <div style={{ fontSize: 10, color: 'var(--text-muted)', marginTop: 8, lineHeight: 1.5 }}>
-          * Novembro parcial (até 18/11). "Qualificada" = profissão do ICP identificada por @ + bio (não é o MQL do funil, que exige também
+          * Novembro até 29/11 (último dia da exportação de seguidores). "Qualificada" = profissão do ICP identificada por @ + bio (não é o MQL do funil, que exige também
           faturamento ≥ R$ 15 mil). "Estética" = do ramo, não qualificada específica. "Não qualif." = profissão fora do nicho. "Sem id." = sem
           sinal de profissão.
         </div>
