@@ -38,7 +38,7 @@ export interface StoryResult {
   agendamentos: string[] | null
 }
 // sequências ainda ativas (o funil segue rodando) — aparece "ativo" no botão
-export const STORY_ACTIVE: string[] = ['2026-12-02']
+export const STORY_ACTIVE: string[] = []
 
 export const STORY_RESULTS: Record<string, StoryResult> = {
   '2026-11-17': { agendamentos: ['Gabriela'] },
